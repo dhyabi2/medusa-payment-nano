@@ -1,0 +1,50 @@
+{
+  "name": "medusa-payment-nano",
+  "version": "0.1.0",
+  "description": "Nano (XNO) payment provider for Medusa v2: customers pay from any Nano wallet, the order is authorized once the send is confirmed on the ledger.",
+  "license": "MIT",
+  "author": "dhyabi2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhyabi2/medusa-payment-nano.git"
+  },
+  "homepage": "https://github.com/dhyabi2/medusa-payment-nano#readme",
+  "keywords": [
+    "medusa",
+    "medusa-v2",
+    "medusa-plugin",
+    "medusa-payment",
+    "payment",
+    "nano",
+    "xno",
+    "cryptocurrency"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test:integration": "vitest run -c vitest.integration.config.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": "^2.0.0"
+  },
+  "devDependencies": {
+    "@medusajs/framework": "2.25.6",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0",
+    "@medusajs/payment": "2.25.6",
+    "@medusajs/test-utils": "2.25.6",
+    "@medusajs/cli": "2.25.6"
+  }
+}
